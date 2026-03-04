@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+         http://www.springframework.org/schema/beans
+         http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="sc1" class="com.school.StudentCourses">
+        <property name="rollNo" value="101"/>
+        <property name="name" value="Shakti"/>
+        <property name="courses">
+            <list>
+                <value>Java</value>
+                <value>Spring</value>
+                <value>Hibernate</value>
+            </list>
+        </property>
+    </bean>
+
+    <bean id="sc2" class="com.school.StudentCourses">
+        <property name="rollNo" value="102"/>
+        <property name="name" value="Gowthami"/>
+        <property name="courses">
+            <list>
+                <value>Python</value>
+                <value>Django</value>
+            </list>
+        </property>
+    </bean>
+
+</beans>
